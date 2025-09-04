@@ -1,0 +1,185 @@
+ 
+/* إعداد عام */
+body {
+ margin: 0;
+ font-family: Arial, sans-serif;
+ background: #fff;
+ color: #222;
+ direction: rtl;
+}
+
+.page-header {
+ background: #111;
+ color: #fff;
+ padding: 10px;
+ text-align: center;
+}
+/* Header */
+.page-header {
+    background: #bd89e7; /* بني غامق */
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+   }
+
+.dashboard {
+ display: flex;
+}
+
+/* الشريط الجانبي */
+.sidebar {
+ background: #222;
+ color: #fff;
+ width: 200px;
+ padding: 20px;
+ min-height: 100vh;
+}
+.sidebar .logo {
+ color: #bd89e7; /* وردي */
+ margin-bottom: 20px;
+}
+.sidebar ul {
+ list-style: none;
+ padding: 0;
+}
+.sidebar ul li {
+ margin: 15px 0;
+}
+.sidebar ul li a {
+ color: #fff;
+ text-decoration: none;
+}
+.sidebar ul li a:hover {
+ color: #bd89e7;
+}
+
+/* المنطقة الرئيسية */
+.main-content {
+ flex: 1;
+ padding: 20px;
+}
+
+/* الشريط العلوي */
+.top-navbar {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ background: #bd89e7;
+ padding: 10px 20px;
+ border-radius: 8px;
+}
+.top-navbar input[type="search"] {
+ padding: 5px;
+ border: none;
+ border-radius: 4px;
+}
+.top-navbar .icons {
+ display: flex;
+ align-items: center;
+ gap: 15px;
+}
+.user-img {
+ border-radius: 50%;
+}
+
+/* شارة الإشعارات */
+.notification {
+ position: relative;
+ font-size: 22px;
+}
+.badge {
+ position: absolute;
+ top: -10px;
+ right: -10px;
+ background: #222;
+ color: #fff;
+ font-size: 12px;
+ padding: 3px 6px;
+ border-radius: 50%;
+ animation: pulse 1s infinite;
+}
+@keyframes pulse {
+ 0% { transform: scale(1); background: #111; }
+ 50% { transform: scale(1.2); background: #bd89e7; }
+ 100% { transform: scale(1); background: #111; }
+}
+
+/* Breadcrumb */
+.breadcrumb h2 {
+ margin: 10px 0 5px;
+}
+.breadcrumb p {
+ color: gray;
+}
+
+/* البطاقات */
+.cards {
+ display: grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap: 15px;
+ margin: 20px 0;
+}
+.card {
+ background: #f9f9f9;
+ padding: 20px;
+ border-left: 5px solid #bd89e7;
+ border-radius: 8px;
+ text-align: center;
+}
+
+/* جدول */
+.table-section table {
+ width: 100%;
+ border-collapse: collapse;
+ margin: 20px 0;
+}
+.table-section th, .table-section td {
+ border: 1px solid #ccc;
+ padding: 10px;
+ text-align: center;
+}
+.table-section th {
+ background: #bd89e7;
+ color: #fff;
+}
+
+/* نموذج */
+.form-section form {
+ display: flex;
+ flex-direction: column;
+ gap: 10px;
+ max-width: 400px;
+}
+.form-section input, .form-section textarea, .form-section select {
+ padding: 8px;
+ border: 1px solid #ccc;
+ border-radius: 5px;
+}
+.form-section button {
+ background: #222;
+ color: #fff;
+ padding: 10px;
+ border: none;
+ border-radius: 5px;
+ cursor: pointer;
+}
+.form-section button:hover {
+ background: #bd89e7;
+}
+
+/* Footer */
+footer {
+ background: #222;
+ color: #fff;
+ text-align: center;
+ padding: 15px;
+ margin-top: 20px;
+}
+footer a {
+ color: #bd89e7;
+ text-decoration: none;
+}
+footer a:hover {
+ text-decoration: underline;
+}
+
